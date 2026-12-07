@@ -6,3 +6,32 @@ button {
     border-radius: 5px;
     cursor: pointer;
 }
+
+.hero {
+    background-image: url('bg-header.png');
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+.logo {
+    width: 100px;
+    height: auto;
+}
+header {
+    background-color: #1a2038;
+}
+.container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
