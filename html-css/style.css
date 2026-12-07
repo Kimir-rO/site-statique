@@ -22,9 +22,6 @@ button {
     width: 100px;
     height: auto;
 }
-header {
-    background-color: #1a2038;
-}
 .container {
     display: flex;
     align-items: center;
@@ -34,4 +31,41 @@ nav ul {
     display: flex;
     gap: 20px;
     list-style: none;
+}
+header {
+    background-color: #1a2038;
+    display: flex;
+    align-items: center;
+}
+.boutons {
+    display: flex;
+    gap: 10px;
+    margin-left: auto;
+}
+.recherche {
+    display: flex;
+    align-items: center;
+    border: 1px solid white;
+    border-radius: 5px;
+    padding: 0 10px;
+}
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+}
+input[type="search"] {
+    background-color: transparent;
+    border: 1px solid white;
+    border-radius: 5px;
+    color: white;
+    padding: 8px 12px;
+}
+.recherche button {
+    background: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
 }
