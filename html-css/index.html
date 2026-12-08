@@ -3,42 +3,119 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>klivio</title>
-    <meta name="description" content="klivio est un site web qui propose des services de développement web et de design graphique.">
+    <title>Klivio - Formations en ligne de développement personnel</title>
+    <meta name="description" content="Klivio propose des formations en ligne pour progresser en développement personnel : prise de parole, gestion du stress, travail en équipe.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-        <header>
-          <img src="logo.png" alt="Logo de klivio" class="logo">
+    <header>
+        <img src="logo.png" alt="Logo de Klivio" class="logo">
         <nav>
-    <ul>
-        <li><a href="#formations">Les formations</a></li>
-    </ul>
-</nav>
-            <form action="#" role="search" class="recherche">
-    <label for="recherche" class="sr-only">Rechercher une formation</label>
-    <input type="search" id="recherche" name="recherche" placeholder="Rechercher">
-    <button type="submit" aria-label="Lancer la recherche">
-    <i class="fa-solid fa-magnifying-glass"></i>
-</button>
-</form>
-<div class="boutons">
-    <a href="#" class="btn btn-clair">Connexion</a>
-<a href="#" class="btn btn-vert">Inscription</a>
-</div>
-      </header>
+            <ul>
+                <li><a href="#formations">Les formations</a></li>
+            </ul>
+        </nav>
+        <form action="#" role="search" class="recherche">
+            <label for="recherche" class="sr-only">Rechercher une formation</label>
+            <input type="search" id="recherche" name="recherche" placeholder="Rechercher">
+            <button type="submit" aria-label="Lancer la recherche">
+                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            </button>
+        </form>
+        <div class="boutons">
+            <a href="#" class="btn btn-clair">Connexion</a>
+            <a href="#" class="btn btn-vert">Inscription</a>
+        </div>
         
-    
-      
-<section class="hero">
-    <h1>Klivio, l'allié de votre progression</h1>
-    <p>Les meilleures formations pour votre développement personnel</p>
-    <a href="#formations" class="btn btn-clair">En savoir plus</a>
-</section>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Klivio, l'allié de votre progression</h1>
+            <p>Les meilleures formations pour votre développement personnel</p>
+            <a href="#formations" class="btn btn-clair">En savoir plus</a>
+        </section>
+
+        <section id="formations">
+            <h2>Les formations populaires</h2>
+            <div class="cartes">
+               <article class="carte">
+    <div class="carte-image">
+        <img src="img-course.png" alt="Formation Parler en public">
+        <p class="prix">15,99 € <del>60 €</del></p>
+    </div>
+    <h3>Parler en public</h3>
+    <p class="formateur">Sonia Lefèvre | Coach prise de parole</p>
+    <p class="etoiles">
+        <i class="fa-solid fa-star" aria-hidden="true"></i>
+        <i class="fa-solid fa-star" aria-hidden="true"></i>
+        <i class="fa-solid fa-star" aria-hidden="true"></i>
+        <i class="fa-solid fa-star" aria-hidden="true"></i>
+        <i class="fa-solid fa-star" aria-hidden="true"></i>
+        <span class="sr-only">Note : 5 sur 5</span>
+    </p>
+    <p>Gagnez en aisance et captivez votre auditoire</p>
+</article>
+ <article class="carte">
+    <div class="carte-image">
+        <img src="img-course.png" alt="Formation Gérer le stress">
+        <p class="prix">15,99 € <del>60 €</del></p>
+    </div>
+    <h3>Gérer le stress</h3>
+    <p class="formateur">Lucie Garnier | Formatrice</p>
+<p class="etoiles">
+    <i class="fa-solid fa-star" aria-hidden="true"></i>
+    <i class="fa-solid fa-star" aria-hidden="true"></i>
+    <i class="fa-solid fa-star" aria-hidden="true"></i>
+    <i class="fa-solid fa-star" aria-hidden="true"></i>
+    <i class="fa-solid fa-star etoile-claire" aria-hidden="true"></i>
+    <span class="sr-only">Note : 4 sur 5</span>
+</p>
+    <p>Apprenez à rester serein face aux défis</p>
+</article>
+ <article class="carte">
+    <div class="carte-image">
+        <img src="img-course.png" alt="Travailler en équipe">
+        <p class="prix">15,99 € <del>60 €</del></p>
+    </div>
+    <h3>Travailler en équipe</h3>
+    <p class="formateur">David Moreau | Expert</p>
+    <p class="etoiles">
+        <i class="fa-solid fa-star" aria-hidden="true"></i>
+        <i class="fa-solid fa-star" aria-hidden="true"></i>
+        <i class="fa-solid fa-star" aria-hidden="true"></i>
+        <i class="fa-solid fa-star" aria-hidden="true"></i>
+        <i class="fa-solid fa-star" aria-hidden="true"></i>
+        <span class="sr-only">Note : 5 sur 5</span>
+    </p>
+    <p>Collaborez efficacement, même à distance</p>
+</article>
+ <article class="carte">
+    <div class="carte-image">
+        <img src="img-course.png" alt="Gérer son temps">
+        <p class="prix">15,99 € <del>60 €</del></p>
+    </div>
+    <h3>Gérer son temps</h3>
+    <p class="formateur">Claire Dumas | Coach organisation</p>
+  <p class="etoiles">
+    <i class="fa-solid fa-star" aria-hidden="true"></i>
+    <i class="fa-solid fa-star" aria-hidden="true"></i>
+    <i class="fa-solid fa-star" aria-hidden="true"></i>
+    <i class="fa-solid fa-star" aria-hidden="true"></i>
+    <i class="fa-solid fa-star etoile-claire" aria-hidden="true"></i>
+    <span class="sr-only">Note : 4 sur 5</span>
+</p>
+    <p>Optimisez vos journées et gagnez en efficacité</p>
+</article>
+            </div>
+            <div class="centre">
+                <a href="#" class="btn btn-sombre">Voir plus de formations</a>
+            </div>
+        </section>
+    </main>
 </body>
 </html>
