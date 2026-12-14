@@ -4,67 +4,14 @@
 
 body {
     margin: 0;
+    font-family: "Montserrat", sans-serif;
 }
 
-button {
-    background-color: #4CAF50;
-    color: white;
-    padding: 10px 20px;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
+button, input {
+    font-family: inherit;
 }
 
-.hero {
-   background-image:
-    linear-gradient(to right, rgba(46, 204, 113, 0.7), rgba(0, 188, 212, 0.7)),
-    url('bg-header.png');
-    background-size: cover;
-    background-position: center;
-    height: 400px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: rgb(0, 0, 0);
-    text-align: center;
-    flex-direction: column;
-    gap: 16px;
-}
-.logo {
-    width: 100px;
-    height: auto;
-    margin-left: 90px;
-}
-.container {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-}
-nav ul {
-    display: flex;
-    gap: 200px;
-    list-style: none;
-}
-header {
-    background-color: #1a2038;
-    display: flex;
-    align-items: center;
-    padding: 20px 25px;
-}
-.boutons {
-    display: flex;
-    gap: 20px;
-    margin-right: 90px;
-}
-.recherche {
-    display: flex;
-    align-items: center;
-    border: 1px solid white;
-    border-radius: 5px;
-    padding: 0 10px;
-    margin: 0 auto;
-    width: 450px;
-}
+/* ---------- Boutons ---------- */
 .btn {
     display: inline-block;
     padding: 10px 20px;
@@ -72,12 +19,94 @@ header {
     text-decoration: none;
     font-weight: 600;
 }
+
 .btn-clair {
     background-color: white;
     color: #1a2038;
     border: 1px solid white;
+}
+
+.btn-vert {
+    background-image: linear-gradient(to right, #2ecc71 0%, #00bcd4 100%);
+    color: #1a2038;
+}
+
+.btn-sombre {
+    background-color: #1a2038;
+    color: white;
+    border: 1px solid #1a2038;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* ---------- Header ---------- */
+header {
+    background-color: #1a2038;
+    display: grid;
+    grid-template-columns: auto auto 1fr auto;
+    align-items: center;
+    gap: 40px;
+    padding: 20px 50px;
+}
+
+.header-gauche {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 100px;
+    height: auto;
+}
+
+.burger {
+    display: none;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+.header-menu {
+    display: contents;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.recherche {
+    display: flex;
+    align-items: center;
+    border: 1px solid white;
     border-radius: 5px;
-}   
+    padding: 0 10px;
+    width: 450px;
+    max-width: 100%;
+    justify-self: center;
+}
+
 .recherche button {
     background: transparent;
     border: none;
@@ -86,6 +115,7 @@ header {
     font-size: 20px;
     margin-left: auto;
 }
+
 .recherche input {
     background: transparent;
     border: none;
@@ -94,35 +124,38 @@ header {
     padding: 8px;
     flex: 1;
 }
-.btn-vert {
-    background-image: linear-gradient(to right, #2ecc71 0%, #00bcd4 100%);
-    color: #1a2038;;
-}
 
-nav a {
-    color: white;
-    text-decoration: none;
-    white-space: nowrap;
-    padding: 150px 200px;
-    margin-left: auto;
-}
-body {
-    margin: 0;
-    font-family: "Montserrat", sans-serif;
-}
-
-button, input {
-    font-family: inherit;
-}
 .recherche input::placeholder {
     font-weight: 600;
     color: white;
     opacity: 1;
 }
 
+.boutons {
+    display: flex;
+    gap: 20px;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+    background-image:
+        linear-gradient(to right, rgba(46, 204, 113, 0.7), rgba(0, 188, 212, 0.7)),
+        url('bg-header.png');
+    background-size: cover;
+    background-position: center;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #1a2038;
+    text-align: center;
+    flex-direction: column;
+    gap: 16px;
+}
+
 .hero h1 {
     margin: 0;
-    font-size: 3.0rem;
+    font-size: clamp(1.8rem, 6vw, 3rem);
     font-weight: 700;
     text-transform: uppercase;
     color: #1a2038;
@@ -130,24 +163,32 @@ button, input {
 
 .hero p {
     margin: 0;
-    font-size: 1.25rem;
+    font-size: clamp(1rem, 3vw, 1.25rem);
     font-weight: 600;
     text-transform: uppercase;
 }
+
+/* ---------- Formations ---------- */
 #formations {
     padding: 40px 50px;
 }
 
-.etoiles {
-    color: #ffc107;
+#formations h2 {
+    font-size: 2.5rem;
+    color: #1a2038;
+    margin: 0 0 40px;
 }
 
-.etoile-claire {
-    opacity: 0.25;
+.cartes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
 }
+
 .carte {
     border-radius: 10px;
 }
+
 .carte-image {
     position: relative;
 }
@@ -156,6 +197,7 @@ button, input {
     width: 100%;
     display: block;
 }
+
 .prix {
     position: absolute;
     right: 10px;
@@ -168,40 +210,540 @@ button, input {
     font-size: 1.1rem;
     border-radius: 20px;
 }
+
 .prix del {
     font-size: 0.7rem;
     font-weight: 400;
 }
-.btn-sombre {
-    background-color: #1a2038;
-    color: white;
-    border: 1px solid #1a2038;
+
+.etoiles {
+    color: #ffc107;
 }
-.sr-only {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    margin: -1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    white-space: nowrap;
-    border: 0;
+
+.etoile-claire {
+    opacity: 0.25;
 }
-.cartes {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 30px;
-}
+
 .centre {
     text-align: center;
     margin-top: 40px;
 }
-#formations h2 {
-    font-size: 2.5rem;
+
+/* ---------- Formations récentes ---------- */
+.recentes {
+    background-color: #1a2038;
+    color: white;
+    padding: 40px 50px;
+}
+
+.recentes h2 {
+    font-size: 1.5rem;
+    color: white;
+    margin: 0 0 30px;
+}
+
+.recentes .prix {
+    background-color: white;
+    color: #1a2038;
+}
+
+/* ---------- Avis ---------- */
+.avis {
+    padding: 40px 100px;
+}
+
+.avis h2 {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 2rem;
     color: #1a2038;
     margin: 0 0 40px;
 }
-#formations {
-    padding: 40px 50px;
+
+.avis-liste {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 60px;
+}
+
+.avis-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.avis-carte h3 {
+    margin: 15px 0 5px;
+    color: #1a2038;
+}
+
+.avis-carte p {
+    line-height: 1.8;
+}
+
+/* ---------- Avantages ---------- */
+.avantages {
+    background-color: #f5f5f5;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    padding: 60px 100px;
+}
+
+.avantages h2 {
+    text-transform: uppercase;
+    font-size: 2rem;
+    color: #1a2038;
+    margin: 0 0 30px;
+}
+
+.avantages ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.avantages li {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+    color: #1a2038;
+}
+
+.avantages li i {
+    color: #2ecc71;
+    width: 24px;
+    margin-top: 5px;
+}
+
+.avantages-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ---------- Auteurs ---------- */
+.auteurs {
+    background-color: #44de8a;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    padding: 60px 100px;
+}
+
+.auteurs-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.auteurs-texte h2 {
+    text-transform: uppercase;
+    font-size: 2rem;
+    font-weight: 800;
+    color: #1a2038;
+    margin: 0 0 30px;
+}
+
+.auteurs ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.auteurs li {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+    color: #1a2038;
+}
+
+.auteurs li i {
+    color: white;
+    width: 24px;
+    margin-top: 5px;
+}
+
+/* ---------- À propos ---------- */
+.a-propos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: #f5f5f5;
+    min-height: 800px;
+}
+
+.a-propos-texte {
+    padding: 80px 100px;
+    align-self: center;
+}
+
+.a-propos-texte h2 {
+    text-transform: uppercase;
+    font-size: 3rem;
+    font-weight: 800;
+    color: #1a2038;
+    margin: 0 0 30px;
+}
+
+.a-propos-texte p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: #1a2038;
+    margin: 0 0 20px;
+}
+
+.a-propos-logo {
+    background-color: #1a2038;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+
+.a-propos-logo img {
+    width: 60%;
+    max-width: 400px;
+    height: auto;
+}
+
+/* ---------- Contact ---------- */
+.contact {
+    padding: 60px 100px;
+}
+
+.contact h2 {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #1a2038;
+    margin: 0 0 20px;
+}
+
+.contact h2::after {
+    content: "";
+    display: block;
+    width: 380px;
+    max-width: 100%;
+    height: 1px;
+    background-color: #2ecc71;
+    margin: 20px auto 0;
+}
+
+.contact-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 150px;
+    margin-top: 50px;
+    min-height: 500px;
+}
+
+.champ-message {
+    grid-column: 1 / -1;
+}
+
+.contact-form label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    background-color: #1a2038;
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: white;
+    opacity: 1;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.btn-envoyer {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: 380px;
+    height: 50px;
+    max-width: 100%;
+    background-color: #44de8a;
+    color: #1a2038;
+    border: none;
+    border-radius: 5px;
+    padding: 14px;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    position: relative;
+    background-color: #1a2038;
+    color: white;
+    padding: 80px 100px 60px;
+    line-height: 1.5;
+}
+
+footer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 15px;
+    background-image: linear-gradient(to right, #2ecc71, #00bcd4);
+}
+
+.footer-haut {
+    display: grid;
+    grid-template-columns: 2.5fr 1fr 1.5fr auto;
+    gap: 40px;
+    align-items: start;
+    padding-bottom: 40px;
+    border-bottom: 2px solid #2ecc71;
+}
+
+.logo-footer {
+    width: 260px;
+    height: auto;
+}
+
+footer ul,
+footer nav ul {
+    display: block;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+footer li {
+    margin-bottom: 12px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+footer h2 {
+    font-size: 1rem;
+    margin: 0 0 20px;
+}
+
+footer .btn-clair,
+footer .btn-vert {
+    color: #1a2038;
+}
+
+.footer-coordonnees i {
+    display: inline-block;
+    width: 35px;
+}
+
+.footer-coordonnees li {
+    display: flex;
+    align-items: flex-start;
+}
+
+.footer-boutons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-boutons .btn {
+    padding: 12px 28px;
+    text-align: center;
+}
+
+.footer-bas {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+}
+
+.footer-social {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+footer .footer-social ul {
+    display: flex;
+    gap: 20px;
+    font-size: 1.8rem;
+}
+
+.copyright,
+.footer-social p {
+    margin: 0;
+}
+
+/* ---------- Focus clavier ---------- */
+a:focus-visible,
+button:focus-visible,
+.contact-form input:focus-visible,
+.contact-form textarea:focus-visible {
+    outline: 3px solid #00bcd4;
+    outline-offset: 2px;
+}
+
+/* ---------- Responsive (toujours en dernier) ---------- */
+@media (max-width: 768px) {
+    header {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .burger {
+        display: block;
+    }
+
+    .header-menu {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        flex-basis: 100%;
+        padding-top: 15px;
+    }
+
+    .header-menu.ouvert {
+        display: flex;
+    }
+
+    .recherche {
+        width: 100%;
+    }
+
+    .hero {
+        padding: 20px;
+    }
+
+    #formations,
+    .recentes,
+    .avis,
+    .contact {
+        padding: 40px 20px;
+    }
+
+    #formations h2,
+    .recentes h2,
+    .avis h2,
+    .avantages h2,
+    .auteurs-texte h2,
+    .a-propos-texte h2,
+    .contact h2 {
+        font-size: clamp(1.6rem, 7vw, 2.2rem);
+    }
+
+    .avantages,
+    .auteurs,
+    .a-propos {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .avantages,
+    .auteurs {
+        padding: 40px 20px;
+    }
+
+    .auteurs-image {
+        order: 2;
+    }
+
+    .avantages li,
+    .auteurs li {
+        font-size: 1.1rem;
+    }
+
+    .a-propos {
+        min-height: 0;
+    }
+
+    .a-propos-texte {
+        padding: 40px 20px;
+    }
+
+    .a-propos-texte p {
+        font-size: 1rem;
+    }
+
+    .a-propos-logo {
+        padding: 60px 20px;
+    }
+
+.contact-form {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    min-height: 0;
+}
+
+    footer {
+        padding: 50px 20px 30px;
+        text-align: center;
+    }
+
+    .footer-haut {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 30px;
+    }
+
+    .logo-footer {
+        width: 180px;
+    }
+
+.footer-boutons,
+.footer-bas {
+    display: none;
+}
+
+.footer-haut {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+    .footer-coordonnees li {
+        justify-content: center;
+    }
+
+    .footer-bas {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    footer .footer-social ul {
+        justify-content: center;
+    }
+
+    .carte h3 {
+        margin-top: 30px;
+    }
 }
